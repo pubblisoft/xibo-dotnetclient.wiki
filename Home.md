@@ -7,6 +7,8 @@ Release notes about this Branch of Official Xibo project
 This is the compilable version of Xibo Signage donet client. The folder contains the VS2012 exp.ed. solution and the CefGlue Branch 2171 v 32bit (chrome component) compiled libraries. 
 This client works only for 32bit Windows O.S.
 
+The Cef sources are also compiled with VS2012.
+
 
 ==============================================
 compile notes for next unreported versions
