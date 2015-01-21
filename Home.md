@@ -1,8 +1,19 @@
 Welcome to the xibo-dotnetclient wiki!
 
+========================================================
+Release notes about this Branch of Official Xibo project
+========================================================
+
+This is the compilable version of Xibo Signage donet client. The folder contains the VS2012 exp.ed. solution and the CefGlue Branch 2171 v 32bit (chrome component) compiled libraries. 
+This client works only for 32bit Windows O.S.
+
+
+==============================================
+compile notes for next unreported versions
+==============================================
+
 to compile the source, get the Xilium CefGlue code
 http://cefbuilds.com/   stable release Branch 2171  (20/01/2015)  choose 32bit version.
-
 
 Get the code from Xilium.CefGlue on github. (The one I used was c3d674a3a8)
 Open the Xilium.CefGlue solution in VS2012
